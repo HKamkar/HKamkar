@@ -8,7 +8,6 @@
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
   <img alt="Focus" src="https://img.shields.io/badge/Focus-Private%20AI%20%7C%20Agents%20%7C%20MLOps-0f172a?style=for-the-badge">
-  <img alt="Vibes" src="https://img.shields.io/badge/Vibes-✨%20Anime%20Dev%20Energy-ff69b4?style=for-the-badge">
 </div>
 
 ---
